@@ -1,1 +1,0 @@
-Welcome to the Factorio Learning Environment Roadmap.
