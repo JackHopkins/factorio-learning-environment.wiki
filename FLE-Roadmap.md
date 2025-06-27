@@ -7,3 +7,4 @@ Welcome to the Factorio Learning Environment Roadmap.
 - Get mine-dojo still seamless pip integration
 - release CLI tool for effortless leaderboard testing
 - support multi-agent integration with an oxford researcher
+- determine whether or not 2.x integration will happen
