@@ -4,11 +4,11 @@ Welcome to the Factorio Learning Environment Roadmap.
 
 ####
 Week of June 29th
-**- restructure code base around new gym environment**
+- **restructure code base around new gym environment**
 - implement proper logging
 - Get mine-dojo like seamless pip integration
 
-##July
+## July
 
 - Do training runs for our own FLE models
 - release CLI tool for effortless leaderboard testing
