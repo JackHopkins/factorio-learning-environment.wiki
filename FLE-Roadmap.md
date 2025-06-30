@@ -7,6 +7,7 @@ Week of June 29th
 - **restructure code base around new gym environment**
 - implement proper logging
 - Get mine-dojo like seamless pip integration
+- publish fle to pypi.prg
 
 ## July
 
