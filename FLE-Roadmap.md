@@ -8,17 +8,15 @@ Welcome to the Factorio Learning Environment Roadmap.
 - publish fle to pypi.prg
 
 #### restructure code base around new gym environment
-* validate installation publish, build, etc.
+* validate installation publish, build, etc. replaced in favour of uv
 
-* python package 
+* data moved to root
 
-* data inside of fle
-
-* leaderboard/docs
+* docs/leaderboard moved to gh_pages
 
 * max_assistant_length
 
-* Legacy Task-Based Configuration
+* Legacy Task-Based Configuration/Legacy parts of repo
 
 * Adopt Neel's structure with one tweak - move examples/ to top level ask harshit.
 
@@ -29,10 +27,6 @@ Welcome to the Factorio Learning Environment Roadmap.
 * Fix the rocket test: Either make it deterministic or remove.
 
 * fle/env/tools/agent/connect_entities/server.lua uncommented
-
-* legacy everything
-
-* It is recommended to keep the integrated GitHub Actions at their latest versions, updating them frequently.
 
 ## July
 
