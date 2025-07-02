@@ -16,6 +16,10 @@ Week of June 29th
 - support multi-agent integration with an oxford researcher
 - determine whether or not 2.x integration will happen
 
+#### hackathon from the 11-12th
+
+- finetuning speedrun
+
 ## presentations
 - ~~cohere (kian)~~
 - gpu mode (tbd)
