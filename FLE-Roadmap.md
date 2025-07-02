@@ -16,6 +16,6 @@ Week of June 29th
 - support multi-agent integration with an oxford researcher
 - determine whether or not 2.x integration will happen
 
-#### presentations
+## presentations
 - ~~cohere (kian)~~
 - gpu mode (tbd)
