@@ -20,7 +20,7 @@ Welcome to the Factorio Learning Environment Roadmap.
 
 * Legacy Task-Based Configuration
 
-* Adopt Neel's structure with one tweak - move tests/ and examples/ to top level.
+* Adopt Neel's structure with one tweak - move examples/ to top level ask harshit.
 
 * Top level examples that are decoupled from fle - add examples/{agents/eval} for implementation examples not part of module install.
 
