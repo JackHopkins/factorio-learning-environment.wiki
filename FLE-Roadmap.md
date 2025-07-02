@@ -7,7 +7,7 @@ Welcome to the Factorio Learning Environment Roadmap.
 - Get mine-dojo like seamless pip integration
 - publish fle to pypi.prg
 
-### restructure code base around new gym environment
+#### restructure code base around new gym environment
 * validate installation publish, build, etc.
 
 * python package 
