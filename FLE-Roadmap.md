@@ -33,6 +33,7 @@ Welcome to the Factorio Learning Environment Roadmap.
 - release CLI tool for effortless leaderboard testing
 - support multi-agent integration with an oxford researcher
 - determine whether or not 2.x integration will happen
+- determine whether claude plays factorio will happen
 
 #### hackathon from the 11-12th
 
