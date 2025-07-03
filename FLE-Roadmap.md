@@ -8,7 +8,6 @@ Welcome to the Factorio Learning Environment Roadmap.
 - publish fle to pypi.prg
 
 #### restructure code base around new gym environment
-* validate installation publish, build, etc. replaced in favour of uv
 
 * data moved to root
 
