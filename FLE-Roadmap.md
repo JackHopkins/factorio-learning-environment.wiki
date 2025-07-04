@@ -32,11 +32,15 @@ Welcome to the Factorio Learning Environment Roadmap.
 - 2000 stars across the org
 - Do training runs for our own FLE models
 - release CLI tool for effortless leaderboard testing
-- support multi-agent integration with an oxford researcher
-- determine whether or not 2.x integration will happen
 - determine whether claude plays factorio will happen
 
-#### hackathon from the 11-12th
+### Week of July 6th
+
+- support multi-agent integration with an oxford researcher
+- determine whether or not 2.x integration will happen
+- https://github.com/JackHopkins/factorio-learning-environment/issues/252
+
+### hackathon from the 11-12th
 
 - finetuning speedrun
 
