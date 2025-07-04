@@ -29,6 +29,7 @@ Welcome to the Factorio Learning Environment Roadmap.
 
 ## July
 
+- 2000 stars across the org
 - Do training runs for our own FLE models
 - release CLI tool for effortless leaderboard testing
 - support multi-agent integration with an oxford researcher
