@@ -9,6 +9,8 @@ Welcome to the Factorio Learning Environment Roadmap.
 
 #### restructure code base around new gym environment
 
+* requirements.txt files
+
 * data moved to root
 
 * docs/leaderboard moved to gh_pages
