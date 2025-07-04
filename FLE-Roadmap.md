@@ -41,6 +41,12 @@ Welcome to the Factorio Learning Environment Roadmap.
 - https://github.com/JackHopkins/factorio-learning-environment/issues/252
 - https://github.com/JackHopkins/factorio-learning-environment/issues/248
 - https://github.com/JackHopkins/factorio-learning-environment/issues/251
+- python package
+* My assumption is that users will start a new project, import FLE, use env = gym.make("Lab") and then feed it some configuration, and use env.run() which would spin up the container (maybe pull down the image) and handle all of the complex handling. So the user wouldn't even need to know what was in the FLE codebase.
+* this sounds good apart from our current config.json setup requiring FLE codebase knowledge, and the aforementioned .env files. Please discuss this at tonights meeting
+
+***
+
 
 ### hackathon from the 11-12th
 
