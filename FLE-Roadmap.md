@@ -39,6 +39,8 @@ Welcome to the Factorio Learning Environment Roadmap.
 - support multi-agent integration with an oxford researcher
 - determine whether or not 2.x integration will happen
 - https://github.com/JackHopkins/factorio-learning-environment/issues/252
+- https://github.com/JackHopkins/factorio-learning-environment/issues/248
+- https://github.com/JackHopkins/factorio-learning-environment/issues/251
 
 ### hackathon from the 11-12th
 
