@@ -1,11 +1,13 @@
 Welcome to the Factorio Learning Environment Roadmap.
 
-~~## June
+~~
+## June
 
 ### Week of June 29th
 - implement proper logging
 - Get mine-dojo like seamless pip integration
-- publish fle to pypi.prg~~
+- publish fle to pypi.prg
+~~
 
 #### restructure code base around new gym environment
 
