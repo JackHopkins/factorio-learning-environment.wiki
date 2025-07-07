@@ -32,9 +32,9 @@ Welcome to the Factorio Learning Environment Roadmap.
 
 - support multi-agent integration with an oxford researcher
 - determine whether or not 2.x integration will happen
-- https://github.com/JackHopkins/factorio-learning-environment/issues/252
-- https://github.com/JackHopkins/factorio-learning-environment/issues/248
-- https://github.com/JackHopkins/factorio-learning-environment/issues/251
+- nightly builds https://github.com/JackHopkins/factorio-learning-environment/issues/252
+- cli wrapper entry point https://github.com/JackHopkins/factorio-learning-environment/issues/248
+- leaderboard https://github.com/JackHopkins/factorio-learning-environment/issues/251
 - implement proper logging
 - Get mine-dojo like seamless pip integration
 - publish fle to pypi.prg
