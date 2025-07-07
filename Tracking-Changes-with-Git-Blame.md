@@ -1,7 +1,3 @@
-## Development and Git History
-
-### Tracking Changes with Git Blame
-
 To see who last modified a file and what they changed, use `git blame`:
 
 ```bash
@@ -24,11 +20,3 @@ git show <commit-hash>
 - Updated the entry point to use the new main() function
 - Added configuration file validation
 - Updated pyproject.toml to use the new entry point
-
-### Recent Changes to run.py
-
-The most recent commit (eb22c677d) by hrshtt made `fle/run.py` a proper CLI tool that:
-- Accepts `--run_config` argument for configuration files
-- Validates that the config file exists before running
-- Provides better error handling and user feedback
-- Enables running with `uv run -m fle.run --run_config=path/to/config.json`
