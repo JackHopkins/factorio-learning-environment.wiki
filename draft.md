@@ -43,11 +43,8 @@ permissions:
         run: uv build
       - name: Publish to TestPyPI
         if: steps.changes.outputs.changed == 'true'
- ci: nightly patch bump and publish job with schedule trigger Looking at the two evaluation functions in `fle/env/instance.py`, I can see why there are two and whether they can be consolidated.
 
-Search files...
-Ran tool
-Based on my analysis, here's why there are two evaluation functions and whether they can be consolidated:
+ci: nightly patch bump and publish job with schedule trigger
 
 ## Why Two Functions Exist
 
