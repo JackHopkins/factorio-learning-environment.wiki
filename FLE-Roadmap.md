@@ -2,23 +2,18 @@ Welcome to the Factorio Learning Environment Roadmap.
 
 #### restructure code base around new gym environment
 
-* requirements.txt files
-
 * data moved to root
 
-* max_assistant_length superfluous
-
 * Legacy Task-Based Configuration/Legacy parts of repo
-
-* Adopt Neel's structure with one tweak - move examples/ to top level ask harshit.
-
-* Top level examples that are decoupled from fle - add examples/{agents/eval} for implementation examples not part of module install.
 
 * Remove unused code: given the restructuring its clear that a lot of code has been broken and needs to either be fixed or be removed. For example /data and many submodules in /eval either need a workflow which will help me confirm they work as intended or we need to come to a decision and remove them.
 
 * Fix the rocket test: Either make it deterministic or remove.
+ 
+There will still be a single .env and a single place where it's loaded for the repository. Right now env variables are loaded everywhere and every single place which needs the value loads them via the os.getenv() function. It's better if we only load it once from the .env and this way we have a single place which reads from .env variables and the rest are handled via python/pydantic with proper validation. 
+the runners inheritance
 
-* fle/env/tools/agent/connect_entities/server.lua uncommented and incorrectly ordered functions
+also would like to discuss the mods requirement for replay data
 
 ## July
 
@@ -26,8 +21,9 @@ Welcome to the Factorio Learning Environment Roadmap.
 - Do training runs for our own FLE models
 - release CLI tool for leaderboard testing
 - determine whether claude plays factorio will happen
-- update readme + pyproject.toml
+- update readme + pyproject.toml + versioning in init vs in about
 - study keyboard + mouse training motivation
+- action space granularity: mapping from FLE to human trajectories: will involve removing complex actions
 
 ### Week of July 6th
 
