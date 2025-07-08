@@ -1,50 +1,53 @@
-```python
-# fle/config.py
-from pydantic import BaseModel, Field, validator
-from typing import Optional, List
-from pathlib import Path
+**Python Packaging Interface Summary for FLE**
 
-class FLEConfig(BaseModel):
-    # Database
-    db_type: str = Field(default="sqlite", description="Database type: sqlite or postgres")
-    sqlite_db_file: Optional[str] = Field(default=".fle/data.db")
-    
-    # API Keys (optional for basic usage)
-    openai_api_key: Optional[str] = None
-    anthropic_api_key: Optional[str] = None
-    
-    # Docker/Cluster
-    cluster_name: Optional[str] = None
-    
-    @validator('db_type')
-    def validate_db_type(cls, v):
-        if v not in ['sqlite', 'postgres']:
-            raise ValueError('db_type must be "sqlite" or "postgres"')
-        return v
-    
-    @classmethod
-    def from_env_file(cls, env_path: str = ".env"):
-        """Load config from .env file"""
-        from dotenv import load_dotenv
-        import os
-        
-        load_dotenv(env_path)
-        
-        return cls(
-            db_type=os.getenv("FLE_DB_TYPE", "sqlite"),
-            sqlite_db_file=os.getenv("SQLITE_DB_FILE", ".fle/data.db"),
-            openai_api_key=os.getenv("OPENAI_API_KEY"),
-            anthropic_api_key=os.getenv("ANTHROPIC_API_KEY"),
-            cluster_name=os.getenv("CLUSTER_NAME"),
-        )
-    
-    def validate_for_experiment(self) -> List[str]:
-        """Return list of missing required fields for experiments"""
-        missing = []
-        
-        # For experiments, you need at least one API key
-        if not self.openai_api_key and not self.anthropic_api_key:
-            missing.append("At least one API key (OPENAI_API_KEY or ANTHROPIC_API_KEY)")
-        
-        return missing
+---
+
+### **User Experience Goal**
+- Users: `uv add factorio-learning-environment`
+- Then: `import gym; env = gym.make("Lab"); env.run()`
+- All config, Docker, and setup handled automatically—no FLE codebase knowledge needed.
+
+---
+
+### **Best Practices to Implement**
+
+1. **CLI Bootstrapping**
+   - Add `fle init` to scaffold configs and `.env`.
+   - Add `fle docker-setup` for Docker automation.
+   - Print clear next steps after CLI commands.
+
+2. **Config & .env Handling**
+   - Auto-load `.env` (with `python-dotenv`).
+   - Allow all config via env vars as fallback/override.
+   - Fail with clear, actionable errors if required config/env vars are missing.
+
+---
+
+### **Implementation Details**
+
+- **Config (`fle/config.py`)**:  
+  - Use Pydantic for config models and validation.
+  - Use `python-dotenv` to load `.env`.
+  - Provide `validate_for_experiment()` for FLE-specific checks.
+
+---
+
+### **Workflow**
+
+```bash
+uv add factorio-learning-environment
+fle init                # Scaffold configs and .env
+fle cluster             # Setup Docker
+fle eval                # Run experiment
 ```
+or
+```python
+from fle.core import FLECore
+fle = FLECore()         # Loads config, validates setup
+fle.run_experiment(...) # Run directly in Python
+```
+
+- Current config/.env setup requires FLE codebase knowledge—this will be fixed by packaging all needed files and providing CLI scaffolding.
+- All config validation and loading will use Pydantic + python-dotenv (no custom code).
+- CLI and Python API will share the same core logic for config, validation, and running experiments.
+- After these changes, FLE will be truly "pip install and go" for both CLI and Python users.

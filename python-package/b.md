@@ -5,10 +5,6 @@ factorio-learning-environment/
 ├── fle/
 │   ├── __init__.py
 │   ├── run.py
-│   ├── cli.py  # NEW
-│   ├── eval/
-│   │   ├── tasks/task_definitions/*.json  # INCLUDED
-│   │   └── algorithms/independent/run_config_example_*.json  # INCLUDED
 │   └── cluster/local/run-envs.sh  # INCLUDED
 ├── .example.env  # INCLUDED
 └── pyproject.toml
@@ -22,7 +18,7 @@ uv add factorio-learning-environment
 fle init
 
 # 3. Setup Docker containers  
-fle docker-setup
+fle cluster
 
 # 4. Run experiment
 fle run --run_config=run_config_example_open_play.json
