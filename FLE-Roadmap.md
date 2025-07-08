@@ -27,6 +27,7 @@ Welcome to the Factorio Learning Environment Roadmap.
 - release CLI tool for leaderboard testing
 - determine whether claude plays factorio will happen
 - update readme + pyproject.toml
+- study keyboard + mouse training motivation
 
 ### Week of July 6th
 
