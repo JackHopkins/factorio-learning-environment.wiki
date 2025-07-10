@@ -9,7 +9,8 @@ Welcome to the Factorio Learning Environment Roadmap.
 * Fix the rocket test: Either make it deterministic or remove.
  
 * There will still be a single .env and a single place where it's loaded for the repository. Right now env variables are loaded everywhere and every single place which needs the value loads them via the os.getenv() function. It's better if we only load it once from the .env and this way we have a single place which reads from .env variables and the rest are handled via python/pydantic with proper validation. 
-the runners inheritance
+
+* the runners inheritance
 
 * also would like to discuss the mods requirement for replay data
 
@@ -28,17 +29,15 @@ the runners inheritance
 
 ### Week of July 6th
 
-- nightly builds https://github.com/JackHopkins/factorio-learning-environment/issues/252
 - leaderboard https://github.com/JackHopkins/factorio-learning-environment/issues/251
 - Get mine-dojo like seamless pip integration
-- publish fle to pypi.prg
 - npx prettier --prose-wrap always --write "**/*.md"
 - diagnose non-deterministic behaviour in the fluid processing tests.
 - update readme + pyproject.toml
 - support headless server replays
--  I think we just need to look at the event trace from @hrshtt 's process, write an algorithm for parsing that into the actions we've defined, and then run the actions we derived and assert that the ending state is identical
+-  look at the event trace, write an algorithm for parsing that into the actions we've defined, and then run the actions we derived and assert that the ending state is identical
 - Harshit to provide a file with a sequence of API actions (not events) for the first 5-10 minutes of Factorio gameplay.
-- Neel and Jack to work on experimenting with training approaches, such as inducing reasoning traces from low-level actions, over the weekend.
+- inducing reasoning traces from low-level actions
 
 
 ### hackathon from the 11-12th
