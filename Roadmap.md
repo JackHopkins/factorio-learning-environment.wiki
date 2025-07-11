@@ -35,7 +35,7 @@ Welcome to the Factorio Learning Environment Roadmap.
 - diagnose non-deterministic behaviour in the fluid processing tests.
 - update readme + pyproject.toml
 - support headless server replays
--  look at the event trace, write an algorithm for parsing that into the actions we've defined, and then run the actions we derived and assert that the ending state is identical
+- look at the event trace, write an algorithm for parsing that into the actions we've defined, and then run the actions we derived and assert that the ending state is identical
 - Harshit to provide a file with a sequence of API actions (not events) for the first 5-10 minutes of Factorio gameplay.
 - inducing reasoning traces from low-level actions
 
