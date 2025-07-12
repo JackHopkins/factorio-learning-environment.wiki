@@ -39,6 +39,7 @@ Welcome to the Factorio Learning Environment Roadmap.
 - support headless server replays
 - look at the event trace, write an algorithm for parsing that into the actions we've defined, and then run the actions we derived and assert that the ending state is identical
 - Harshit to provide a file with a sequence of API actions (not events) for the first 5-10 minutes of Factorio gameplay.
+- replace env with gym env
 
 #### data run
 - should have prepared better, repo is not in a state for running benchmarks
