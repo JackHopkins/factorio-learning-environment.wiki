@@ -26,6 +26,8 @@ Welcome to the Factorio Learning Environment Roadmap.
 - support multi-agent integration with an oxford researcher
 - determine whether or not 2.x integration will happen
 - implement proper logging
+- make fle as lean as possible
+- run SFT model on benchmark to compare results with baseline
 
 ### Week of July 6th
 
@@ -37,8 +39,11 @@ Welcome to the Factorio Learning Environment Roadmap.
 - support headless server replays
 - look at the event trace, write an algorithm for parsing that into the actions we've defined, and then run the actions we derived and assert that the ending state is identical
 - Harshit to provide a file with a sequence of API actions (not events) for the first 5-10 minutes of Factorio gameplay.
-- inducing reasoning traces from low-level actions
 
+#### data run
+- should have prepared better, repo is not in a state for running benchmarks
+- I spun up 14 clusters
+- model cruft, nothing should be printing to users standard out, should be configurable
 
 ### hackathon from the 11-12th
 
@@ -47,3 +52,4 @@ Welcome to the Factorio Learning Environment Roadmap.
 ## presentations
 - ~~cohere (kian)~~
 - gpu mode (tbd)
+
