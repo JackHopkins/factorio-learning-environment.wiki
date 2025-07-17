@@ -29,14 +29,11 @@ Welcome to the Factorio Learning Environment Roadmap.
 - make fle as lean as possible
 - run SFT model on benchmark to compare results with baseline
 
-### Week of July 6th
+### Week of July 13th
 
 - leaderboard https://github.com/JackHopkins/factorio-learning-environment/issues/251
-- Get mine-dojo like seamless pip integration
 - npx prettier --prose-wrap always --write "**/*.md"
-- diagnose non-deterministic behaviour in the fluid processing tests.
 - update readme + pyproject.toml
-- support headless server replays
 - look at the event trace, write an algorithm for parsing that into the actions we've defined, and then run the actions we derived and assert that the ending state is identical
 - Harshit to provide a file with a sequence of API actions (not events) for the first 5-10 minutes of Factorio gameplay.
 - replace env with gym env
@@ -46,11 +43,10 @@ Welcome to the Factorio Learning Environment Roadmap.
 - I spun up 14 clusters
 - model cruft, nothing should be printing to users standard out, should be configurable
 
-### hackathon from the 11-12th
-
-- finetuning speedrun
 
 ## presentations
 - ~~cohere (kian)~~
 - gpu mode (tbd)
 
+## Hold 
+- diagnose non-deterministic behaviour in the fluid processing tests.
