@@ -33,6 +33,10 @@ Welcome to the Factorio Learning Environment Roadmap.
     - Harshit to provide a file with a sequence of API actions (not events) for the first 5-10 minutes of Factorio gameplay.
 - Modify the MCTS code to work with gym_env and then remove previous env
 - v0.3.0
+    - everyone add their name to pyproject.toml
+    - benchmarking results to leaderboard
+    - update readme properly
+    - release webpage
 
 ## Unknown
 - diagnose non-deterministic behaviour in the fluid processing tests.
