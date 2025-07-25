@@ -12,41 +12,29 @@ Welcome to the Factorio Learning Environment Roadmap.
 
 * the runners inheritance
 
-* also would like to discuss the mods requirement for replay data
-
 ## July
 
 - 2000 stars across the org
 - Do training runs for our own FLE models
-- release CLI tool for leaderboard testing
-- determine whether claude plays factorio will happen
-- study keyboard + mouse training motivation
-- action space granularity: mapping from FLE to human trajectories: will involve removing complex actions
-- Modify the MCTS code to work with gym_env and then remove previous env.
 - support multi-agent integration with an oxford researcher
 - determine whether or not 2.x integration will happen
 - implement proper logging
 - make fle as lean as possible
 - run SFT model on benchmark to compare results with baseline
 
-### Week of July 13th
+### Week of July 20th
 
-- leaderboard https://github.com/JackHopkins/factorio-learning-environment/issues/251
+- [leaderboard](https://github.com/JackHopkins/factorio-learning-environment/issues/251)
 - npx prettier --prose-wrap always --write "**/*.md"
 - update readme + pyproject.toml
-- look at the event trace, write an algorithm for parsing that into the actions we've defined, and then run the actions we derived and assert that the ending state is identical
-- Harshit to provide a file with a sequence of API actions (not events) for the first 5-10 minutes of Factorio gameplay.
-- replace env with gym env
+- action space granularity:
+    - mapping from FLE to human trajectories: will involve removing complex actions
+    - look at the event trace, write an algorithm for parsing that into the actions we've defined, and then run the actions we derived and assert that the ending state is identical
+    - Harshit to provide a file with a sequence of API actions (not events) for the first 5-10 minutes of Factorio gameplay.
+- Modify the MCTS code to work with gym_env and then remove previous env
+- v0.3.0
 
-#### data run
-- should have prepared better, repo is not in a state for running benchmarks
-- I spun up 14 clusters
-- model cruft, nothing should be printing to users standard out, should be configurable
-
-
-## presentations
-- ~~cohere (kian)~~
-- gpu mode (tbd)
-
-## Hold 
+## Unknown
 - diagnose non-deterministic behaviour in the fluid processing tests.
+- determine whether claude plays factorio will happen
+- study keyboard + mouse training motivation
