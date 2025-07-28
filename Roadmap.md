@@ -8,7 +8,7 @@ Welcome to the Factorio Learning Environment Roadmap.
 
 * Fix the rocket test: Either make it deterministic or remove.
  
-* There will still be a single .env and a single place where it's loaded for the repository. Right now env variables are loaded everywhere and every single place which needs the value loads them via the os.getenv() function. It's better if we only load it once from the .env and this way we have a single place which reads from .env variables and the rest are handled via python/pydantic with proper validation. 
+* There will still be a single .env and a single place where it's loaded for the repository. Right now env variables are loaded everywhere and every single place which needs the value loads them via the os.getenv() function. It's better if we only load it once from the .env and this way we have a single place which reads from .env variables and the rest are handled via python/pydantic with proper validation. i.e. have a single source of truth config file (details in the post repo restructure enhancements issue)
 
 * the runners inheritance
 
@@ -22,16 +22,11 @@ Welcome to the Factorio Learning Environment Roadmap.
 - make fle as lean as possible
 - run SFT model on benchmark to compare results with baseline
 
-### Week of July 20th
+### Week of July 27th
 
 - [leaderboard](https://github.com/JackHopkins/factorio-learning-environment/issues/251)
 - npx prettier --prose-wrap always --write "**/*.md"
 - update readme + pyproject.toml
-- action space granularity:
-    - mapping from FLE to human trajectories: will involve removing complex actions
-    - look at the event trace, write an algorithm for parsing that into the actions we've defined, and then run the actions we derived and assert that the ending state is identical
-    - Harshit to provide a file with a sequence of API actions (not events) for the first 5-10 minutes of Factorio gameplay.
-- Modify the MCTS code to work with gym_env and then remove previous env
 - v0.3.0
     - everyone add their name to pyproject.toml
     - benchmarking results to leaderboard
@@ -42,3 +37,8 @@ Welcome to the Factorio Learning Environment Roadmap.
 - diagnose non-deterministic behaviour in the fluid processing tests.
 - determine whether claude plays factorio will happen
 - study keyboard + mouse training motivation
+- Modify the MCTS code to work with gym_env and then remove previous env
+- action space granularity:
+    - mapping from FLE to human trajectories: will involve removing complex actions
+    - look at the event trace, write an algorithm for parsing that into the actions we've defined, and then run the actions we derived and assert that the ending state is identical
+    - Harshit to provide a file with a sequence of API actions (not events) for the first 5-10 minutes of Factorio gameplay.
